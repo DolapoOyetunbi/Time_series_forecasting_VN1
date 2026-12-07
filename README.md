@@ -170,7 +170,6 @@ VN1-Weekly-Sales-Forecasting/
 │   └── 04_model_ensembling.ipynb
 │
 ├── README.md
-└── .gitignore
 ```
 
 ### Directory Descriptions
